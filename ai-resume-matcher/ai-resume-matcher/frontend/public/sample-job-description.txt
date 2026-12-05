@@ -1,0 +1,24 @@
+Junior Full Stack Developer
+
+About the role
+We are looking for a Junior Full Stack Developer to join our product team. You will build and maintain web applications used by thousands of customers, working closely with designers and backend engineers.
+
+Responsibilities
+- Develop responsive user interfaces using React and TypeScript.
+- Build and maintain REST APIs with Node.js and Express.js.
+- Design database schemas and write efficient queries in PostgreSQL.
+- Write unit tests and participate in code reviews.
+- Deploy applications using Docker and CI/CD pipelines on AWS.
+- Collaborate with the team in an Agile environment.
+
+Requirements
+- Bachelor's degree in Computer Science or a related field.
+- Good knowledge of JavaScript, HTML and CSS.
+- Experience with React, Node.js and PostgreSQL.
+- Familiarity with Git and GitHub.
+- Basic understanding of Docker, AWS and CI/CD.
+- Strong problem solving and communication skills.
+
+Nice to have
+- Experience with TypeScript and Redis.
+- Knowledge of system design fundamentals.

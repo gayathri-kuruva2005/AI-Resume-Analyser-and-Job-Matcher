@@ -1,0 +1,12 @@
+{
+  "name": "ai-resume-matcher-backend",
+  "version": "1.0.0",
+  "description": "Backend for the AI Resume Analyzer & Job Matcher (Node.js built-in http module only).",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "MIT"
+}
